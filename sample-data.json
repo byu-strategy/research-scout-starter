@@ -1,0 +1,569 @@
+{
+  "retrieved": "2026-07-17",
+  "source": "api.openalex.org",
+  "n_requested": 37,
+  "n_found": 37,
+  "works": [
+    {
+      "openalex_id": "https://openalex.org/W4247155454",
+      "doi": "https://doi.org/10.5465/amr.2018.0072",
+      "title": "Artificial Intelligence and Management: The Automation–Augmentation Paradox",
+      "year": 2021,
+      "cited_by_count": 1962,
+      "authors": [
+        "Sebastian Raisch",
+        "Sebastian Krakowski"
+      ],
+      "venue": "Academy of Management Review",
+      "abstract": "Taking three recent business books on artificial intelligence (AI) as a starting point, we explore the automation and augmentation concepts in the management domain. Whereas automation implies that machines take over a human task, augmentation means that humans collaborate closely with machines to perform a task. Taking a normative stance, the three books advise organizations to prioritize augmentation, which they relate to superior performance. Using a more comprehensive paradox theory perspective, we argue that, in the management domain, augmentation cannot be neatly separated from automation. These dual AI applications are interdependent across time and space, creating a paradoxical tension. Overemphasizing either augmentation or automation fuels reinforcing cycles with negative organizational and societal outcomes. However, if organizations adopt a broader perspective comprising both automation and augmentation, they could deal with the tension and achieve complementarities that benefit business and society. Drawing on our insights, we conclude that management scholars need to be involved in research on the use of AI in organizations. We also argue that a substantial change is required in how AI research is currently conducted in order to develop meaningful theory and to provide practice with sound advice."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4384154918",
+      "doi": "https://doi.org/10.1126/science.adh2586",
+      "title": "Experimental evidence on the productivity effects of generative artificial intelligence",
+      "year": 2023,
+      "cited_by_count": 1426,
+      "authors": [
+        "Shakked Noy",
+        "Whitney Zhang"
+      ],
+      "venue": "Science",
+      "abstract": "We examined the productivity effects of a generative artificial intelligence (AI) technology, the assistive chatbot ChatGPT, in the context of midlevel professional writing tasks. In a preregistered online experiment, we assigned occupation-specific, incentivized writing tasks to 453 college-educated professionals and randomly exposed half of them to ChatGPT. Our results show that ChatGPT substantially raised productivity: The average time taken decreased by 40% and output quality rose by 18%. Inequality between workers decreased, and concern and excitement about AI temporarily rose. Workers exposed to ChatGPT during the experiment were 2 times as likely to report using it in their real job 2 weeks after the experiment and 1.6 times as likely 2 months after the experiment."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4366817968",
+      "doi": "https://doi.org/10.3386/w31161",
+      "title": "Generative AI at Work",
+      "year": 2023,
+      "cited_by_count": 865,
+      "authors": [
+        "Erik Brynjolfsson",
+        "Danielle Li",
+        "Lindsey Raymond"
+      ],
+      "venue": "National Bureau of Economic Research",
+      "abstract": "We study the staggered introduction of a generative AI-based conversational assistant using data from 5,179 customer support agents.Access to the tool increases productivity, as measured by issues resolved per hour, by 14 percent on average, with the greatest impact on novice and lowskilled workers, and minimal impact on experienced and highly skilled workers.We provide suggestive evidence that the AI model disseminates the potentially tacit knowledge of more able workers and helps newer workers move down the experience curve.In addition, we show that AI assistance improves customer sentiment, reduces requests for managerial intervention, and improves employee retention."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4386827556",
+      "doi": "https://doi.org/10.2139/ssrn.4573321",
+      "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of AI on Knowledge Worker Productivity and Quality",
+      "year": 2023,
+      "cited_by_count": 714,
+      "authors": [
+        "Fabrizio Dell’Acqua",
+        "Edward McFowland",
+        "Ethan Mollick",
+        "Hila Lifshitz‐Assaf",
+        "Katherine C. Kellogg",
+        "Saran Rajendran",
+        "Lisa Krayer",
+        "François Candelon",
+        "Karim R. Lakhani"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "abstract": null
+    },
+    {
+      "openalex_id": "https://openalex.org/W4361019934",
+      "doi": "https://doi.org/10.5465/amj.2022.0426",
+      "title": "When and How Artificial Intelligence Augments Employee Creativity",
+      "year": 2023,
+      "cited_by_count": 640,
+      "authors": [
+        "Nan Jia",
+        "Xueming Luo",
+        "Fang Zheng",
+        "Chengcheng Liao"
+      ],
+      "venue": "Academy of Management Journal",
+      "abstract": "Can artificial intelligence (AI) assist human employees in increasing employee creativity? Drawing on research on AI–human collaboration, job design, and employee creativity, we examine AI assistance in the form of a sequential division of labor within organizations: in a task, AI handles the initial portion, which is well-codified and repetitive, and employees focus on the subsequent portion, involving higher-level problem-solving. First, we provide causal evidence from a field experiment conducted at a telemarketing company. We find that AI assistance in generating sales leads, on average, increases employees’ creativity in answering customers’ questions during subsequent sales persuasion. Enhanced creativity leads to increased sales. However, this effect is much more pronounced for higher-skilled employees. Next, we conducted a qualitative study using semi-structured interviews with the employees. We found that AI assistance changes job design by intensifying employees’ interactions with more serious customers. This change enables higher-skilled employees to generate innovative scripts and develop positive emotions at work, which are conducive to creativity. By contrast, with AI assistance, lower-skilled employees make limited improvements to scripts and experience negative emotions at work. We conclude that employees can achieve AI-augmented creativity, but this desirable outcome is skill-biased by favoring experts with greater job skills."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4407142724",
+      "doi": "https://doi.org/10.1093/qje/qjae044",
+      "title": "Generative AI at Work",
+      "year": 2025,
+      "cited_by_count": 591,
+      "authors": [
+        "Erik Brynjolfsson",
+        "Danielle Li",
+        "Lindsey Raymond"
+      ],
+      "venue": "The Quarterly Journal of Economics",
+      "abstract": "Abstract We study the staggered introduction of a generative AI–based conversational assistant using data from 5,172 customer-support agents. Access to AI assistance increases worker productivity, as measured by issues resolved per hour, by 15% on average, with substantial heterogeneity across workers. The effects vary significantly across different agents. Less experienced and lower-skilled workers improve both the speed and quality of their output, while the most experienced and highest-skilled workers see small gains in speed and small declines in quality. We also find evidence that AI assistance facilitates worker learning and improves English fluency, particularly among international agents. While AI systems improve with more training data, we find that the gains from AI adoption are largest for moderately rare problems, where human agents have less baseline experience but the system still has adequate training data. Finally, we provide evidence that AI assistance improves the experience of work along several dimensions: customers are more polite and less likely to ask to speak to a manager."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4205420544",
+      "doi": "https://doi.org/10.1287/orsc.2021.1549",
+      "title": "To Engage or Not to Engage with AI for Critical Judgments: How Professionals Deal with Opacity When Using AI for Medical Diagnosis",
+      "year": 2022,
+      "cited_by_count": 505,
+      "authors": [
+        "Sarah Lebovitz",
+        "Hila Lifshitz‐Assaf",
+        "Natalia Levina"
+      ],
+      "venue": "Organization Science",
+      "abstract": "Artificial intelligence (AI) technologies promise to transform how professionals conduct knowledge work by augmenting their capabilities for making professional judgments. We know little, however, about how human-AI augmentation takes place in practice. Yet, gaining this understanding is particularly important when professionals use AI tools to form judgments on critical decisions. We conducted an in-depth field study in a major U.S. hospital where AI tools were used in three departments by diagnostic radiologists making breast cancer, lung cancer, and bone age determinations. The study illustrates the hindering effects of opacity that professionals experienced when using AI tools and explores how these professionals grappled with it in practice. In all three departments, this opacity resulted in professionals experiencing increased uncertainty because AI tool results often diverged from their initial judgment without providing underlying reasoning. Only in one department (of the three) did professionals consistently incorporate AI results into their final judgments, achieving what we call engaged augmentation. These professionals invested in AI interrogation practices—practices enacted by human experts to relate their own knowledge claims to AI knowledge claims. Professionals in the other two departments did not enact such practices and did not incorporate AI inputs into their final decisions, which we call unengaged “augmentation.” Our study unpacks the challenges involved in augmenting professional judgment with powerful, yet opaque, technologies and contributes to literature on AI adoption in knowledge work."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4313890705",
+      "doi": "https://doi.org/10.1287/orsc.2022.1651",
+      "title": "“Collaborating” with AI: Taking a System View to Explore the Future of Work",
+      "year": 2023,
+      "cited_by_count": 314,
+      "authors": [
+        "Callen Anthony",
+        "Beth A. Bechky",
+        "Anne‐Laure Fayard"
+      ],
+      "venue": "Organization Science",
+      "abstract": "In the wake of media hype about artificial intelligence (AI)/human collaboration, organizations are investing considerable resources into developing and using AI. In this paper, we draw on theories of technology in organizations to frame new directions for the study of what it means to work “with” AI. Drawing on prior literature, we consider how interactions between users and AI might unfold through theoretical lenses which cast technology as a tool and as a medium. Reflecting on how AI technologies diverge from technologies studied in the past, we propose a new perspective, which considers technology as a counterpart in a system of work that includes its design, implementation, and use. This perspective encourages developing a grounded understanding of how AI intersects with work, and therefore ethnography, building on thick descriptions, is an apt approach. We argue that relational ethnographic approaches can assist organization theorists in navigating the methodological challenges of taking a counterpart perspective and propose several strategies for future research. Funding: The research was partially funded from the European Union’s Horizon 2020 research and innovation program under grant agreement no. 951735."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4401533174",
+      "doi": "https://doi.org/10.1287/orsc.2023.18430",
+      "title": "The Crowdless Future? Generative AI and Creative Problem-Solving",
+      "year": 2024,
+      "cited_by_count": 240,
+      "authors": [
+        "Léonard Boussioux",
+        "Jacqueline N. Lane",
+        "Miaomiao Zhang",
+        "Vladimir Jaćimović",
+        "Karim R. Lakhani"
+      ],
+      "venue": "Organization Science",
+      "abstract": "The rapid advances in generative artificial intelligence (AI) open up attractive opportunities for creative problem-solving through human-guided AI partnerships. To explore this potential, we initiated a crowdsourcing challenge focused on sustainable, circular economy business ideas generated by the human crowd (HC) and collaborative human-AI efforts using two alternative forms of solution search. The challenge attracted 125 global solvers from various industries, and we used strategic prompt engineering to generate the human-AI solutions. We recruited 300 external human evaluators to judge a randomized selection of 13 out of 234 solutions, totaling 3,900 evaluator-solution pairs. Our results indicate that while human crowd solutions exhibited higher novelty—both on average and for highly novel outcomes—human-AI solutions demonstrated superior strategic viability, financial and environmental value, and overall quality. Notably, human-AI solutions cocreated through differentiated search, where human-guided prompts instructed the large language model to sequentially generate outputs distinct from previous iterations, outperformed solutions generated through independent search. By incorporating “AI in the loop” into human-centered creative problem-solving, our study demonstrates a scalable, cost-effective approach to augment the early innovation phases and lays the groundwork for investigating how integrating human-AI solution search processes can drive more impactful innovations. Funding: This work was supported by Harvard Business School (Division of Research and Faculty Development) and the Laboratory for Innovation Science at Harvard (LISH) at the Digital Data and Design (D 3 ) Institute at Harvard. Supplemental Material: The online appendix is available at https://doi.org/10.1287/orsc.2023.18430 ."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4390605317",
+      "doi": "https://doi.org/10.5465/amr.2021.0421",
+      "title": "Combining Human and Artificial Intelligence: Hybrid Problem-Solving in Organizations",
+      "year": 2024,
+      "cited_by_count": 226,
+      "authors": [
+        "Sebastian Raisch",
+        "Kateryna Fomina"
+      ],
+      "venue": "Academy of Management Review",
+      "abstract": "Organizations increasingly use artificial intelligence (AI) to solve previously unexplored problems. While routine tasks can be automated, the intricate nature of exploratory tasks, such as solving new problems, demands a hybrid approach that integrates human intelligence with AI. We argue that the outcomes of this human–AI collaboration are contingent on the processes employed to combine human intelligence and AI. Our model unpacks three hybrid problem-solving processes and their outcomes: Compared to human problem-solving, autonomous search generates more distant solutions, sequential search enables more local solutions, and interactive search promotes more recombinative ones. Collectively, these hybrid problem-solving processes broaden the range of organizational search outcomes. We enrich the behavioral theory of the firm with a technology-conscious perspective of organizational problem-solving that complements its traditional human-centric perspective. Additionally, we contribute to the literature on AI in management by extending its scope from using predictive AI for routine tasks to generative AI applications for more exploratory tasks."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4296963432",
+      "doi": "https://doi.org/10.1002/joom.1215",
+      "title": "How information technology automates and augments processes: Insights from Artificial‐Intelligence‐based systems in professional service operations",
+      "year": 2022,
+      "cited_by_count": 218,
+      "authors": [
+        "Martin Spring",
+        "James Faulconbridge",
+        "Atif Sarwar"
+      ],
+      "venue": "Journal of Operations Management",
+      "abstract": "Abstract This study contributes to the technology management literature on the effects of IT on operations processes by examining the use of systems based on Artificial Intelligence (AI) in professional services. The paper builds on key concepts on AI, information systems, professional work, and professional services operations management. A model is developed to explain how AI‐based systems combine with humans to do work, both automating and augmenting the work of the professional, leading to process improvement and extension of the service offering. The study uses case‐based research in two law firms and two accountancy firms using AI‐based systems. It shows that AI‐based systems are used selectively, mainly on high‐volume, back‐office tasks, across the sequence of stages in the professional service process—diagnosis, inference, and treatment. Automation using AI relieves professionals from repetitive tasks, while AI achieves augmentation by buffering professionals from low‐value activity, making their expertise scalable and providing new analytical insights. System use can improve performance in delivering core professional services and enable service extension into additional, high‐value advisory work. The model and research approach have potential implications for other emerging areas of technology management in OM."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4387299529",
+      "doi": "https://doi.org/10.1177/01492063231194968",
+      "title": "Human-AI Ensembles: When Can They Work?",
+      "year": 2023,
+      "cited_by_count": 171,
+      "authors": [
+        "Vivek Choudhary",
+        "Arianna Marchetti",
+        "Yash Raj Shrestha",
+        "Phanish Puranam"
+      ],
+      "venue": "Journal of Management",
+      "abstract": "An “ensemble” approach to decision-making involves aggregating the results from different decision makers solving the same problem (i.e., a division of labor without specialization). We draw on the literatures on machine learning-based Artificial Intelligence (AI) as well as on human decision-making to propose conditions under which human-AI ensembles can be useful. We argue that human and AI-based algorithmic decision-making can be usefully ensembled even when neither has a clear advantage over the other in terms of predictive accuracy, and even if neither alone can attain satisfactory accuracy in absolute terms. Many managerial decisions have these attributes, and collaboration between humans and AI is usually ruled out in such contexts because the conditions for specialization are not met. However, we propose that human-AI collaboration through ensembling is still a possibility under the conditions we identify."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4404389403",
+      "doi": "https://doi.org/10.1002/smj.3677",
+      "title": "Generative artificial intelligence and evaluating strategic decisions",
+      "year": 2024,
+      "cited_by_count": 158,
+      "authors": [
+        "Anil R. Doshi",
+        "J. Jason Bell",
+        "Emil Mirzayev",
+        "Bart Vanneste"
+      ],
+      "venue": "Strategic Management Journal",
+      "abstract": "Abstract Research Summary Strategic decisions are uncertain and often irreversible. Hence, predicting the value of alternatives is important for strategic decision making. We investigate the use of generative artificial intelligence (AI) in evaluating strategic alternatives using business models generated by AI (study 1) or submitted to a competition (study 2). Each study uses a sample of 60 business models and examines agreement in business model rankings made by large language models (LLMs) and those by human experts. We consider multiple LLMs, assumed LLM roles, and prompts. We find that generative AI often produces evaluations that are inconsistent and biased. However, when aggregating evaluations, AI rankings tend to resemble those of human experts. This study highlights the value of generative AI in strategic decision making by providing predictions. Managerial Summary Managers are seeking to create value by integrating generative AI into their organizations. We show how managers can use generative AI to help evaluate strategic decisions. Generative AI's single evaluations are often inconsistent or biased. However, if managers aggregate many evaluations across LLMs, prompts, or roles, the results show that the resulting evaluations tend to resemble those of human experts. This approach allows managers to obtain insight on strategic decisions across a variety of domains with relatively low investments in time or resources, which can be combined with human inputs."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4402758071",
+      "doi": "https://doi.org/10.1287/orsc.2023.18441",
+      "title": "The Short-Term Effects of Generative Artificial Intelligence on Employment: Evidence from an Online Labor Market",
+      "year": 2024,
+      "cited_by_count": 151,
+      "authors": [
+        "Xiang Hui",
+        "Oren Reshef",
+        "Luofeng Zhou"
+      ],
+      "venue": "Organization Science",
+      "abstract": "Generative artificial intelligence (AI) holds the potential to either complement workers by enhancing their productivity or substitute them. We examine the short-term effects of the recently released generative AI models (ChatGPT, DALL-E 2, and Midjourney) on the employment outcomes of freelancers on a large online platform. We find that freelancers in highly affected occupations suffer from the introduction of generative AI, experiencing reductions in both employment and earnings. We find similar effects studying the release of other image-based generative AI models. Exploring the heterogeneity by freelancers’ employment history, we do not find evidence that high-quality service, measured by their past performance and employment, moderates the adverse effects on employment. In fact, we find suggestive evidence that top freelancers are disproportionately affected by AI. These results suggest that generative AI may transform the role of human capital in the organization and reduce overall demand for workers. Supplemental Material: The online appendices are available at https://doi.org/10.1287/orsc.2023.18441 ."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4403429068",
+      "doi": "https://doi.org/10.1287/mnsc.2023.03014",
+      "title": "Large Language Model in Creative Work: The Role of Collaboration Modality and User Expertise",
+      "year": 2024,
+      "cited_by_count": 137,
+      "authors": [
+        "Zenan Chen",
+        "Jason Chan"
+      ],
+      "venue": "Management Science",
+      "abstract": "Since the launch of ChatGPT in December 2022, large language models (LLMs) have been rapidly adopted by businesses to assist users in a wide range of open-ended tasks, including creative work. Although the versatility of LLM has unlocked new ways of human-artificial intelligence collaboration, it remains uncertain how LLMs should be used to enhance business outcomes. To examine the effects of human-LLM collaboration on business outcomes, we conducted an experiment where we tasked expert and nonexpert users to write an ad copy with and without the assistance of LLMs. Here, we investigate and compare two ways of working with LLMs: (1) using LLMs as “ghostwriters,” which assume the main role of the content generation task, and (2) using LLMs as “sounding boards” to provide feedback on human-created content. We measure the quality of the ads using the number of clicks generated by the created ads on major social media platforms. Our results show that different collaboration modalities can result in very different outcomes for different user types. Using LLMs as sounding boards enhances the quality of the resultant ad copies for nonexperts. However, using LLMs as ghostwriters did not provide significant benefits and is, in fact, detrimental to expert users. We rely on textual analyses to understand the mechanisms, and we learned that using LLMs as ghostwriters produces an anchoring effect, which leads to lower-quality ads. On the other hand, using LLMs as sounding boards helped nonexperts achieve ad content with low semantic divergence to content produced by experts, thereby closing the gap between the two types of users. This paper was accepted by D. J. Wu, information systems. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2023.03014 ."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4392976364",
+      "doi": "https://doi.org/10.2196/56764",
+      "title": "Large Language Models and User Trust: Consequence of Self-Referential Learning Loop and the Deskilling of Health Care Professionals",
+      "year": 2024,
+      "cited_by_count": 132,
+      "authors": [
+        "Avishek Choudhury",
+        "Zaira S. Chaudhry"
+      ],
+      "venue": "Journal of Medical Internet Research",
+      "abstract": "As the health care industry increasingly embraces large language models (LLMs), understanding the consequence of this integration becomes crucial for maximizing benefits while mitigating potential pitfalls. This paper explores the evolving relationship among clinician trust in LLMs, the transition of data sources from predominantly human-generated to artificial intelligence (AI)-generated content, and the subsequent impact on the performance of LLMs and clinician competence. One of the primary concerns identified in this paper is the LLMs' self-referential learning loops, where AI-generated content feeds into the learning algorithms, threatening the diversity of the data pool, potentially entrenching biases, and reducing the efficacy of LLMs. While theoretical at this stage, this feedback loop poses a significant challenge as the integration of LLMs in health care deepens, emphasizing the need for proactive dialogue and strategic measures to ensure the safe and effective use of LLM technology. Another key takeaway from our investigation is the role of user expertise and the necessity for a discerning approach to trusting and validating LLM outputs. The paper highlights how expert users, particularly clinicians, can leverage LLMs to enhance productivity by off-loading routine tasks while maintaining a critical oversight to identify and correct potential inaccuracies in AI-generated content. This balance of trust and skepticism is vital for ensuring that LLMs augment rather than undermine the quality of patient care. We also discuss the risks associated with the deskilling of health care professionals. Frequent reliance on LLMs for critical tasks could result in a decline in health care providers' diagnostic and thinking skills, particularly affecting the training and development of future professionals. The legal and ethical considerations surrounding the deployment of LLMs in health care are also examined. We discuss the medicolegal challenges, including liability in cases of erroneous diagnoses or treatment advice generated by LLMs. The paper references recent legislative efforts, such as The Algorithmic Accountability Act of 2023, as crucial steps toward establishing a framework for the ethical and responsible use of AI-based technologies in health care. In conclusion, this paper advocates for a strategic approach to integrating LLMs into health care. By emphasizing the importance of maintaining clinician expertise, fostering critical engagement with LLM outputs, and navigating the legal and ethical landscape, we can ensure that LLMs serve as valuable tools in enhancing patient care and supporting health care professionals. This approach addresses the immediate challenges posed by integrating LLMs and sets a foundation for their maintainable and responsible use in the future."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4390491666",
+      "doi": "https://doi.org/10.17705/1jais.00861",
+      "title": "Navigating Generative Artificial Intelligence Promises and Perils for Knowledge and Creative Work",
+      "year": 2024,
+      "cited_by_count": 130,
+      "authors": [
+        "Hind Benbya",
+        "Franz Strich",
+        "Toomas Tamm"
+      ],
+      "venue": "Journal of the Association for Information Systems",
+      "abstract": "Generative artificial intelligence (GenAI) is rapidly becoming a viable tool to enhance productivity and act as a catalyst for innovation across various sectors. Its ability to perform tasks that have traditionally required human judgment and creativity is transforming knowledge and creative work. Yet it also raises concerns and implications that could reshape the very landscape of knowledge and creative work. In this editorial, we undertake an in-depth examination of both the opportunities and challenges presented by GenAI for future IS research."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4393165031",
+      "doi": "https://doi.org/10.5465/amr.2022.0041",
+      "title": "Artificial Intelligence, Trust, and Perceptions of Agency",
+      "year": 2024,
+      "cited_by_count": 124,
+      "authors": [
+        "Bart Vanneste",
+        "Phanish Puranam"
+      ],
+      "venue": "Academy of Management Review",
+      "abstract": "Modern artificial intelligence (AI) technologies based on deep learning architectures are often perceived as agentic to varying degrees—typically, as more agentic than other technologies but less agentic than humans. We theorize how different levels of perceived agency of AI affect human trust in AI. We do so by investigating three causal pathways. First, an AI (and its designer) perceived as more agentic will be seen as more capable, and therefore will be perceived as more trustworthy. Second, the more the AI is perceived as agentic, the more important are trustworthiness perceptions about the AI relative to those about its designer. Third, because of betrayal aversion, the anticipated psychological cost of the AI violating trust increases with how agentic it is perceived to be. These causal pathways imply, perhaps counterintuitively, that making an AI appear more agentic may increase or decrease the trust that humans place in it: success at meeting the Turing test may go hand in hand with a decrease of trust in AI. We formulate propositions linking agency perceptions to trust in AI, by exploiting variations in the context in which the human–AI interaction occurs and the dynamics of trust updating."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4387539693",
+      "doi": "https://doi.org/10.1287/mnsc.2021.00588",
+      "title": "Friend or Foe? Teaming Between Artificial Intelligence and Workers with Variation in Experience",
+      "year": 2023,
+      "cited_by_count": 111,
+      "authors": [
+        "Weiguang Wang",
+        "Guodong Gao",
+        "Ritu Agarwal"
+      ],
+      "venue": "Management Science",
+      "abstract": "As artificial intelligence (AI) applications become more pervasive, it is critical to understand how knowledge workers with different levels and types of experience can team with AI for productivity gains. We focus on the influence of two major types of human work experience (narrow experience based on the specific task volume and broad experience based on seniority) on the human-AI team dynamics. We developed an AI solution for medical chart coding in a publicly traded company and conducted a field study among the knowledge workers. Based on a detailed analysis performed at the medical chart level, we find evidence that AI benefits workers with greater task-based experience, but senior workers gain less from AI than their junior colleagues. Further investigation reveals that the relatively lower productivity lift from AI is not a result of seniority per se but lower trust in AI, likely triggered by the senior workers’ broader job responsibilities. This study provides new empirical insights into the differential roles of worker experience in the collaborative dynamics between AI and knowledge workers, which have important societal and business implications. This paper was accepted by Kartik Hosanagar, information systems. Funding: This work was supported by Inovalon [Sponsor of the Health Insights AI Laboratory]. Supplemental Material: The data files and online appendix are available at https://doi.org/10.1287/mnsc.2021.00588 ."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4366425800",
+      "doi": "https://doi.org/10.2139/ssrn.4414065",
+      "title": "Occupational Heterogeneity in Exposure to Generative AI",
+      "year": 2023,
+      "cited_by_count": 101,
+      "authors": [
+        "Edward W. Felten",
+        "Manav Raj",
+        "Robert Seamans"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "abstract": null
+    },
+    {
+      "openalex_id": "https://openalex.org/W4322771200",
+      "doi": "https://doi.org/10.1111/joms.12915",
+      "title": "Relational Expertise: What Machines Can't Know",
+      "year": 2023,
+      "cited_by_count": 84,
+      "authors": [
+        "Pauli Pakarinen",
+        "Ruthanne Huising"
+      ],
+      "venue": "Journal of Management Studies",
+      "abstract": "Abstract Professions continue to be the primary means through which societies institutionalize expertise. Recent analyses and narratives predict that artificial intelligence (AI) will make meaningful inroads into non‐routine reasoning about complex cases, threatening the authority of professions. These predictions, we argue, draw on substantialist understandings of expertise as an intellectual possession, a mental achievement, or a cognitive state performed – by humans or machines – to achieve effects. A synthesis of empirical studies shows that expertise is more accurately conceptualized as relationally constituted – generated, applied, and recognized – through interactions. Relational expertise creates challenges of opacity, translation, and accountability for the development and deployment of AI technologies in the context of professional work. A relational understanding of expertise disrupts notions that professions may be augmented with, subordinated to, or dismantled by AI technologies. Instead, AI technologies are embedded in the network of interactions through which the relational expertise of professions is constituted."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4405896613",
+      "doi": "https://doi.org/10.1073/pnas.2414972121",
+      "title": "The unequal adoption of ChatGPT exacerbates existing inequalities among workers",
+      "year": 2024,
+      "cited_by_count": 79,
+      "authors": [
+        "Anders Humlum",
+        "Emilie Vestergaard"
+      ],
+      "venue": "Proceedings of the National Academy of Sciences",
+      "abstract": "We study the adoption of ChatGPT, the icon of Generative AI, using a large-scale survey linked to comprehensive register data in Denmark. Surveying 18,000 workers from 11 exposed occupations, we document that ChatGPT is widespread, especially among younger and less-experienced workers. However, substantial inequalities have emerged. Women are 16 percentage points less likely to have used the tool for work. Furthermore, despite its potential to lift workers with less expertise, users of ChatGPT earned slightly more already before its arrival, even given their lower tenure. Workers see a substantial productivity potential in ChatGPT but are often hindered by employer restrictions and a perceived need for training."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4312117652",
+      "doi": "https://doi.org/10.1111/isj.12420",
+      "title": "Managing artificial intelligence projects: Key insights from an AI consulting firm",
+      "year": 2022,
+      "cited_by_count": 62,
+      "authors": [
+        "Grégory Vial",
+        "Ann‐Frances Cameron",
+        "Tanya Giannelia",
+        "Jinglu Jiang"
+      ],
+      "venue": "Information Systems Journal",
+      "abstract": "Abstract While organisations are increasingly interested in artificial intelligence (AI), many AI projects encounter significant issues or even fail. To gain a deeper understanding of the issues that arise during these projects and the practices that contribute to addressing them, we study the case of Consult, a North American AI consulting firm that helps organisations leverage the power of AI by providing custom solutions. The management of AI projects at Consult is a multi‐method approach that draws on elements from traditional project management, agile practices, and AI workflow practices. While the combination of these elements enables Consult to be effective in delivering AI projects to their customers, our analysis reveals that managing AI projects in this way draw upon three core logics , that is, commonly shared norms, values, and prescribed behaviours which influence actors' understanding of how work should be done. We identify that the simultaneous presence of these three logics—a traditional project management logic, an agile logic, and an AI workflow logic—gives rise to conflicts and issues in managing AI projects at Consult, and successfully managing these AI projects involves resolving conflicts that arise between them. From our case findings, we derive four strategies to help organisations better manage their AI projects."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4406798513",
+      "doi": "https://doi.org/10.1287/mnsc.2024.05420",
+      "title": "Who Is AI Replacing? The Impact of Generative AI on Online Freelancing Platforms",
+      "year": 2025,
+      "cited_by_count": 53,
+      "authors": [
+        "Ozge Demirci",
+        "Jonas Hannane",
+        "Xinrong Zhu"
+      ],
+      "venue": "Management Science",
+      "abstract": "This paper studies the impact of generative artificial intelligence (AI) technologies on the demand for online freelancers using a large data set from a leading global freelancing platform. We identify the types of jobs that are more affected by generative AI and quantify the magnitude of the heterogeneous impact. Our findings indicate a 21% decrease in the number of job posts for automation-prone jobs related to writing and coding compared with jobs requiring manual-intensive skills within eight months after the introduction of ChatGPT. We show that the reduction in the number of job posts increases competition among freelancers, whereas the remaining automation-prone jobs are of greater complexity and offer higher pay. We also find that the introduction of image-generating AI technologies led to a 17% decrease in the number of job posts related to image creation. We use Google Trends to show that the more pronounced decline in the demand for freelancers within automation-prone jobs correlates with their higher public awareness of ChatGPT’s substitutability. This paper was accepted by Duncan Simester, marketing. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2024.05420 ."
+    },
+    {
+      "openalex_id": "https://openalex.org/W7135096569",
+      "doi": "https://doi.org/10.1287/orsc.2025.21838",
+      "title": "Navigating the Jagged Technological Frontier: Field Experimental Evidence of the Effects of Artificial Intelligence on Knowledge Worker Productivity and Quality",
+      "year": 2026,
+      "cited_by_count": 49,
+      "authors": [
+        "Fabrizio Dell’Acqua",
+        "Edward McFowland",
+        "Ethan Mollick",
+        "Hila Lifshitz",
+        "Katherine C. Kellogg",
+        "Saran Rajendran",
+        "Lisa Krayer",
+        "François Candelon",
+        "Karim R. Lakhani"
+      ],
+      "venue": "Organization Science",
+      "abstract": "We introduce and study the concept of a “jagged technology frontier” to describe the uneven impact of artificial intelligence (AI) capabilities, where AI assistance improves performance for some tasks but worsens it for others, even within the same knowledge workflow and with a seemingly similar level of difficulty. In collaboration with the global management consulting firm Boston Consulting Group, we have developed realistic management consulting tasks and examined the human performance implications of using AI to perform complex and knowledge-intensive work. The preregistered experiment involved 758 knowledge workers. After establishing a performance baseline on similar tasks, subjects were randomly assigned to one of three conditions: no AI access, GPT-4 AI access, or GPT-4 AI access with a prompt engineering overview. For each one of a set of 18 realistic knowledge tasks within the frontier of AI capabilities ranging from creative to analytical tasks, subjects using AI outperformed those not using AI, completing 12.2% more tasks and completing them 25.1% more quickly on average while also delivering solutions of significantly improved quality. However, for a complex managerial task selected to be outside the frontier, subjects using AI were 19% less likely to produce correct solutions compared with those without AI, pointing to potential limitations of AI supporting knowledge workers. We discuss the positive and negative implications of AI-aided human performance in knowledge-intensive tasks. Funding: Financial support of the Harvard Business School Digital Data Design Institute and Division of Research and Faculty Development is acknowledged. Supplemental Material: The online appendix is available at https://doi.org/10.1287/orsc.2025.21838 ."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4409319034",
+      "doi": "https://doi.org/10.3386/w33641",
+      "title": "The Cybernetic Teammate: A Field Experiment on Generative AI Reshaping Teamwork and Expertise",
+      "year": 2025,
+      "cited_by_count": 43,
+      "authors": [
+        "Fabrizio Dell’Acqua",
+        "Charles Ayoubi",
+        "Hila Lifshitz",
+        "Raffaella Sadun",
+        "Ethan Mollick",
+        "Lilach Mollick",
+        "Yi Han",
+        "J. H. Goldman",
+        "Harikrishnan S. Nair",
+        "Stewart Taub",
+        "Karim R. Lakhani"
+      ],
+      "venue": "National Bureau of Economic Research",
+      "abstract": "We examine how artificial intelligence transforms the core pillars of collaboration-performance, expertise sharing, and social engagement-through a pre-registered field experiment with 776 professionals at Procter & Gamble, a global consumer packaged goods company.Working on real product innovation challenges, professionals were randomly assigned to work either with or without AI, and either individually or with another professional in new product development teams.Our findings reveal that AI significantly enhances performance: individuals with AI matched the performance of teams without AI, demonstrating that AI can effectively replicate certain benefits of human collaboration.Moreover, AI breaks down functional silos.Without AI, R&D professionals tended to suggest more technical solutions, while Commercial professionals leaned towards commercially-oriented proposals.Professionals using AI produced balanced solutions, regardless of their professional background.Finally, AI's language-based interface prompted more positive self-reported emotional responses among participants, suggesting it can fulfill part of the social and motivational role traditionally offered by human teammates.Our results suggest that AI adoption at scale in knowledge work reshapes not only performance but also how expertise and social connectivity manifest within teams, compelling organizations to rethink the very structure of collaborative work."
+    },
+    {
+      "openalex_id": "https://openalex.org/W7124974472",
+      "doi": "https://doi.org/10.1287/mnsc.2025.02523",
+      "title": "The Rapid Adoption of Generative AI",
+      "year": 2026,
+      "cited_by_count": 17,
+      "authors": [
+        "Alexander Bick",
+        "Adam Blandin",
+        "David J. Deming"
+      ],
+      "venue": "Management Science",
+      "abstract": "Generative artificial intelligence (genAI) is a potentially important new technology, but its impact on the economy depends on the speed and intensity of adoption. This paper reports results from a series of nationally representative U.S. surveys of genAI use at work and at home. As of late 2024, 45% of the U.S. population age 18–64 uses genAI. Among employed respondents, 27% used genAI for work at least once in the previous week: 10% used it every workday and 17% on some but not all workdays. Relative to each technology’s first mass-market product launch, work adoption of genAI has been faster than the personal computer (PC), and overall adoption has outpaced both PCs and the internet by an even wider margin. Between 1% and 7% of all work hours are currently assisted by genAI, and respondents report time savings equivalent to 1.4% of total work hours. Potential productivity gains vary widely by industry, and firm climate and policies play an important role in adoption patterns. This paper was accepted by Alfonso Gambardello, business strategy. Funding: This work was supported by the Walmart Foundation [Grant 252882]. Supplemental Material: The online appendix and data files are available at https://doi.org/10.1287/mnsc.2025.02523 ."
+    },
+    {
+      "openalex_id": "https://openalex.org/W7128474010",
+      "doi": "https://doi.org/10.1111/joms.70063",
+      "title": "The Acceleration of Artificial Intelligence: Rethinking Organization and Work in an Era of Rapid Technological Change",
+      "year": 2026,
+      "cited_by_count": 17,
+      "authors": [
+        "Dominic Chalmers",
+        "Richard ‘Rick’ Hunt",
+        "Stella Pachidi",
+        "Kristina Potočnik",
+        "David M. Townsend"
+      ],
+      "venue": "Journal of Management Studies",
+      "abstract": "Abstract Artificial intelligence (AI) is transforming the epistemic, interactional, and institutional foundations of contemporary organizations, yet management and organization studies are only beginning to theorise the implications of this shift. Existing research often treats “AI” as a singular construct, despite the fact that predictive, generative, agentic, and embodied systems rely on different logics and produce distinct organizational outcomes. This article interrogates the limits of this conceptual flattening and argues that cumulative theorising requires more precise specification of the technological systems under study. Drawing on developments across the field, we demonstrate how different modes of AI reshape core organizational constructs, including expertise, judgement, coordination, authority, and institutional adaptation. We advance a heuristic framework that differentiates among contemporary AI systems and clarifies their distinct affordances. The article concludes by outlining a research agenda that focusses on the shifting loci of agency, new decision architectures, and the normative and institutional challenges introduced by increasingly powerful AI systems."
+    },
+    {
+      "openalex_id": "https://openalex.org/W4407843052",
+      "doi": "https://doi.org/10.1016/j.infoandorg.2025.100559",
+      "title": "Novice risk work: How juniors coaching seniors on emerging technologies such as generative AI can lead to learning failures",
+      "year": 2025,
+      "cited_by_count": 12,
+      "authors": [
+        "Katherine C. Kellogg",
+        "Hila Lifshitz",
+        "Steven Randazzo",
+        "Ethan Mollick",
+        "Fabrizio Dell’Acqua",
+        "Edward McFowland",
+        "François Candelon",
+        "Karim R. Lakhani"
+      ],
+      "venue": "Information and Organization",
+      "abstract": "Historically, junior professionals have mentored senior professionals around new technologies, because juniors are typically more willing than seniors to perform lower-level tasks to learn new skills, better able than seniors to engage in real-time experimentation close to the work itself, and more willing than seniors to learn innovative methods that conflict with traditional identities and norms. However, we know little about what happens when emerging technologies have a high level of uncertainty in their use, because they have wide-ranging capabilities and are exponentially changing. With the rise of Artificial Intelligence, specifically learning algorithms and LLMs, such contexts may be increasingly common. In our study conducted with the Boston Consulting Group, a global management consulting firm, we interviewed 78 junior consultants in July–August 2023 who had recently participated in a field experiment that gave them access for the first time to generative AI (GPT-4) for a strategic business problem solving task. Drawing from junior professionals' in situ reflections soon after the experiment, we found that junior professionals may fail to manage risks around uncertain emerging technologies because juniors are likely to recommend three kinds of novice risk work tactics that: 1) are grounded in a lack of deep understanding of technologies that have uncertain and wide-ranging capabilities and are changing exponentially, 2) focus on change to human routines rather than system design, and 3) focus on interventions at the project-level rather than system deployer- or ecosystem-level. The implications of novice risk work are that, when junior professionals are expected to be a source of expertise in the use of uncertain, emerging technologies, this can lead to learning failures. This study contributes to our understanding of occupational learning around emerging technologies, risk work in organizations, and human-computer interaction. • Junior professionals may fail to be a source of expertise for seniors in GenAI use. • Juniors' focus on human routines and project-level work fails to manage novel risks. • GenAI risk work must target developers and system deployers in addition to users. • And it must target data, models, and infrastructure in addition to human routines. • GenAI requires system-level intervention for most effective organizational use."
+    },
+    {
+      "openalex_id": "https://openalex.org/W7131867455",
+      "doi": "https://doi.org/10.1287/mnsc.2025.00535",
+      "title": "The Effects of Generative AI on High-Skilled Work: Evidence from Three Field Experiments with Software Developers",
+      "year": 2026,
+      "cited_by_count": 9,
+      "authors": [
+        "Kevin Zheyuan Cui",
+        "Mert Demirer",
+        "Sonia Jaffe",
+        "Leon Musolff",
+        "Sida Peng",
+        "Tobias Salz"
+      ],
+      "venue": "Management Science",
+      "abstract": "This study evaluates the effect of generative artificial intelligence (AI) on software developer productivity via randomized controlled trials at Microsoft, Accenture, and an anonymous Fortune 100 company. These field experiments, run by the companies as part of their ordinary course of business, provided a random subset of developers with access to an AI-based coding assistant suggesting intelligent code completions. Although each experiment is noisy and results vary across experiments, when data are combined across three experiments and 4,867 developers, our analysis reveals a 26.08% increase (standard error: 10.3%) in completed tasks among developers using the AI tool. Notably, less experienced developers had higher adoption rates and greater productivity gains. This paper was accepted by Jean-Pierre Dube, marketing. Funding: M. Demirer and T. Salz thank the MIT GenAI Initiative for funding. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mnsc.2025.00535 ."
+    },
+    {
+      "openalex_id": "https://openalex.org/W7130353381",
+      "doi": "https://doi.org/10.1287/orsc.2023.18224",
+      "title": "Knowing Enough to Be Dangerous: The Problem of “Artificial Certainty” for Expert Authority When Using AI for Decision Making and Planning",
+      "year": 2026,
+      "cited_by_count": 4,
+      "authors": [
+        "Leonardi",
+        "Virginia Leavell"
+      ],
+      "venue": "Organization Science",
+      "abstract": "This study examines how experts who use advanced artificial intelligence (AI) technologies that generate highly detailed and realistic representations can create what we term “artificial certainty,” which we define as the illusion that complex future outcomes are definitively knowable, even though they are inherently uncertain. Through a comparative study of two urban planning organizations using the same AI simulation tool, we show how this artificial certainty emerges from the ways process experts create and deploy AI-generated representations. The findings reveal three interconnected representational practices that shape how laypeople perceive the certainty of a representation: controlling the level of detail, shaping stakeholder engagement, and constructing the model’s meaning. We find that when process experts emphasize enhancement—amplifying technological capabilities within these practices—stakeholders mistake representations for reality, undermining expert authority. Conversely, when process experts engage in modulation—tempering how AI outputs are presented and integrated into decision making—they preserve the authority necessary to keep uncertainty alive. These findings reconceptualize process expertise as a distinct form of interpretive work that helps maintain useful levels of uncertainty in the face of growing pressures toward artificial certainty. Based on these insights, we develop a critical distinction between representations of the future versus representations for the future, offering new ways to theorize decision making under uncertainty as organizations increasingly deploy sophisticated AI systems. Funding: This work was supported by the National Science Foundation [Grants SES-1057148 and SES-2051896]."
+    },
+    {
+      "openalex_id": "https://openalex.org/W7114889935",
+      "doi": "https://doi.org/10.2139/ssrn.4921696",
+      "title": "Cyborgs, Centaurs and Self-Automators: The Three Modes of Human-GenAI Knowledge Work and Their Implications for Skilling and the Future of Expertise",
+      "year": 2024,
+      "cited_by_count": 2,
+      "authors": [
+        "Steven Randazzo",
+        "Hila Lifshitz-Assaf",
+        "Katherine Kellogg",
+        "Fabrizio Dell'Acqua",
+        "Ethan R. Mollick",
+        "François Candelon",
+        "Karim R. Lakhani"
+      ],
+      "venue": "SSRN Electronic Journal",
+      "abstract": null
+    },
+    {
+      "openalex_id": "https://openalex.org/W4407207292",
+      "doi": "https://doi.org/10.24251/hicss.2025.017",
+      "title": "Consulting in the Age of AI: A Qualitative Study on the Impact of Generative AI on Management Consultancy Services",
+      "year": 2025,
+      "cited_by_count": 2,
+      "authors": [
+        "Frédéric Tronnier",
+        "Robin Bernet",
+        "Sascha Löbner",
+        "Kai Rannenberg"
+      ],
+      "venue": "Proceedings of the ... Annual Hawaii International Conference on System Sciences/Proceedings of the Annual Hawaii International Conference on System Sciences",
+      "abstract": "The business model of management consultancies (MCs) traditionally relies on human expertise to address complex challenges of clients. Generative artificial intelligence (GenAI) has the potential to enhance efficiency and optimize processes in traditionally personalized and knowledge-intensive domains. By employing qualitative content analysis on 15 interviews with consultants from various MCs, this qualitative study investigates the impact of GenAI on the business model (BM) of MCs. Various subcategories for value creation, value proposition and value capturing, impacted by GenAI, are derived. The findings suggest that GenAI enhances process efficiencies, automates routine tasks and optimizes knowledge management, allowing consultants to focus on higher-value, creative tasks. New opportunities to reduce cost and to create additional revenue streams are identified, that come with additional challenges. The continued need for human-driven insights and client relationships remains critical, indicating that generative AI is viewed more as a strategic complement, rather than a replacement for consultants."
+    },
+    {
+      "openalex_id": "https://openalex.org/W7155048115",
+      "doi": "https://doi.org/10.1002/smj.70090",
+      "title": "Scaling high and wide: How firms leverage AI and organizational design to overcome the scale‐scope trade‐off",
+      "year": 2026,
+      "cited_by_count": 1,
+      "authors": [
+        "Feng Wan",
+        "Tianxi Yang",
+        "Xianwei Shi",
+        "Ke Rong",
+        "Shahzad Ansari"
+      ],
+      "venue": "Strategic Management Journal",
+      "abstract": "Abstract Research Summary The trade‐off between scale and scope has long posed a strategic dilemma, especially in digital settings, where specialization enables hyperscaling. Drawing on a longitudinal case study of ByteDance, we theorize how digital firms can overcome this constraint through the use of artificial intelligence (AI) combined with an adaptive organizational design. AI evolves and improves through self‐learning and cross‐fertilization across domains, becoming increasingly valuable as learning accumulates. This, however, is contingent on access to structurally related data that allow learning to transfer across domains. We show how AI reverses the conventional logic of the resource‐based view: rather than valuable resources enabling diversification, diversification amplifies the value of resources. AI thus transforms the scale‐scope nexus from being a trade‐off into a source of strategic advantage. Managerial Summary The growing centrality of AI and digital platforms is reshaping how firms pursue and sustain growth. This study examines how ByteDance leveraged AI and adaptive organizational design not only to scale rapidly but also to diversify across industries and markets. Rather than incurring rising costs or coordination complexity, the firm's AI capabilities improved with each deployment through cross‐fertilization across domains, enabling more efficient growth across multiple domains. For managers, the findings highlight how dynamic combinations of AI and organizational structure can help overcome traditional trade‐offs between scale and scope, opening new pathways for scalable, cross‐market expansion in increasingly competitive environments."
+    },
+    {
+      "openalex_id": "https://openalex.org/W7164527973",
+      "doi": "https://doi.org/10.1287/orsc.2025.20702",
+      "title": "The Cybernetic Teammate: A Field Experiment on Generative AI and Teamwork",
+      "year": 2026,
+      "cited_by_count": 0,
+      "authors": [
+        "Fabrizio Dell’Acqua",
+        "Charles Ayoubi",
+        "Hila Lifshitz‐Assaf",
+        "Raffaella Sadun",
+        "Ethan Mollick",
+        "Lilach Mollick",
+        "Yi Han",
+        "Jeff Goldman",
+        "Hari Nair",
+        "Stew Taub",
+        "Karim R. Lakhani"
+      ],
+      "venue": "Organization Science",
+      "abstract": "We examine how artificial intelligence (AI) impacts three core pillars of collaboration—performance enhancement, expertise integration, and social engagement—through a preregistered field experiment with 791 professionals at Procter &amp; Gamble, a global consumer packaged goods company. Working on real product innovation challenges, professionals were randomly assigned to work either with or without AI, and either individually or with another professional in new product development teams. Our findings show that (1) AI significantly enhances performance: individuals with AI matched the performance of teams without AI, suggesting that AI can effectively replicate certain benefits of human collaboration. Moreover, (2) AI helps bridge functional silos: without AI, research and development professionals tended to suggest more technical solutions, whereas commercial professionals leaned toward commercially oriented proposals. Professionals using AI produced more balanced solutions, regardless of their professional background. (3) AI’s language-based interface prompted more positive self-reported emotional responses among participants, suggesting it can fulfill part of the social and motivational role traditionally offered by human teammates. Finally, decomposing the innovation process suggests that AI primarily enhances the quality of generated ideas, shifting the distribution of creative output upward, whereas human judgment retains value in evaluative selection. This finding highlights the multiple and complementary roles that human and AI partners can play in new product development tasks and creative problem solving. More generally, our results suggest that AI adoption in knowledge work affects not only performance but also how expertise and sociality appear within teams, offering insights into the impact of generative AI on collaborative work within organizations. Funding: Funding for this research was provided in part by Harvard Business School. Supplemental Material: The online appendix is available at https://doi.org/10.1287/orsc.2025.20702 ."
+    },
+    {
+      "openalex_id": "https://openalex.org/W7160399888",
+      "doi": "https://doi.org/10.1002/smj.70099",
+      "title": "<scp>Artificial intelligence</scp> adoption and the demand for managerial expertise",
+      "year": 2026,
+      "cited_by_count": 0,
+      "authors": [
+        "Liudmila Alekseeva",
+        "José Azar",
+        "Mireia Giné",
+        "Sampsa Samila"
+      ],
+      "venue": "Strategic Management Journal",
+      "abstract": "Abstract Research Summary This paper examines how firms' adoption of artificial intelligence (AI) relates to the demand for managers and managerial skills. Using a skills‐based measure of AI adoption derived from Lightcast job postings, we show that firms with greater AI adoption post more managerial vacancies and a higher share of such vacancies than less intensive adopters. These relationships are strongest in manufacturing and among firms with higher research &amp; development intensity. Greater AI adoption is also associated with shifts in managerial skill requirements toward interpersonal and growth‐oriented skills, including stakeholder management, creativity, and sales management, and away from routine administrative skills such as budgeting, planning, staff management, and customer service. Overall, the results suggest a reconfiguration of managerial roles toward capabilities facilitating scaling, coordination, and adaptation in AI‐enabled environments. Managerial Summary As artificial intelligence (AI) becomes more prevalent within firms, managers and executives face a practical question about how managerial roles may change. Using US job postings data from 2010 to 2022, we find that firms with higher AI adoption exhibit relatively greater demand for managerial roles, especially in manufacturing and among more innovative firms. We also find that more intensive AI adoption is associated with changes in what managers are expected to do. Demand shifts away from routine administrative skills such as budgeting and planning and toward growth‐related skills such as sales, creativity, and stakeholder management. Overall, the evidence suggests a growing emphasis on managerial roles that relate to scaling, coordination, and organizational adaptation."
+    },
+    {
+      "openalex_id": "https://openalex.org/W7167042820",
+      "doi": "https://doi.org/10.1108/intr-09-2025-1539",
+      "title": "Bridge or barrier? The impact of GAI chatbot-based pre-consultations on patients' subsequent trust in physicians",
+      "year": 2026,
+      "cited_by_count": 0,
+      "authors": [
+        "Ping Li",
+        "Lun Li",
+        "Junwei Kuang"
+      ],
+      "venue": "Internet Research",
+      "abstract": "Purpose Generative artificial intelligence (GAI) chatbots are increasingly used as pre-consultation tools in healthcare. However, while prior research has primarily explored patients' adoption of GAI chatbots or their effects on health outcomes, the impact of GAI chatbot-based pre-consultations on patients' subsequent trust in physicians remains underexplored. This study examines how perceived information quality and privacy concerns about GAI chatbots during pre-consultations shape patients' perceived usefulness of GAI chatbots and, in turn, influence their subsequent trust in physicians. We also investigate the moderating roles of patients' speciesism and health literacy. Design/methodology/approach Drawing on trust theory, this study develops a research model. It analyzes survey data from 356 individuals in China who used GAI chatbots before consulting a physician using partial least squares structural equation modeling (PLS-SEM). Findings The results show that GAI chatbot-based pre-consultations have a double-edged effect driven by a benefit-risk mechanism: high-quality information enhances perceived usefulness, which in turn strengthens physician trust, whereas privacy concerns undermine subsequent trust in physicians by reducing perceived usefulness. Moreover, the positive relationship between perceived usefulness and subsequent trust in physicians is stronger among patients with lower levels of speciesism and health literacy. Originality/value By identifying a novel pathway through which patient–AI interactions during pre-consultations shape subsequent physician–patient trust, this study highlights the double-edged nature of the use of GAI chatbots, extends prior research on GAI chatbots and physician–patient trust, and offers actionable implications for the design of GAI-enabled pre-consultation tools."
+    }
+  ]
+}
